@@ -1,0 +1,19 @@
+{
+  "name": "dbk-to-waveform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Convierte respaldos compatibles de la Korg D3200 en proyectos Tracktion Waveform",
+  "bin": {
+    "dbk-to-waveform": "./cli.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "cli.cjs",
+    "converter.cjs"
+  ]
+}

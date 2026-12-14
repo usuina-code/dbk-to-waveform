@@ -1,0 +1,8 @@
+node_modules/
+proyectos-waveform/
+*.dbk
+*.DBK
+*.wav
+*.WAV
+*.tracktionedit
+.waveform*
