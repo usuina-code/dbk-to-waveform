@@ -22,6 +22,17 @@ En Waveform, abre **Projects → Open Project**, selecciona la **carpeta del pro
 
 La CLI crea una carpeta por canción y se detiene para esa canción si el destino ya existe. Puede continuar con los demás argumentos. `--dry-run` valida sin escribir. `--json` devuelve `results` y `errors`; los códigos de salida son 0 (correcto), 1 (alguna conversión fallida) y 2 (uso incorrecto).
 
+## Interfaz gráfica para Windows
+
+Desde el repositorio clonado, abre **Abrir GUI.cmd** con doble clic. El lanzador compila la ventana con .NET Framework y la abre. Si tienes el paquete ya compilado, extrae el ZIP completo y abre **dbk-to-waveform-gui.exe**. En ambos casos hace falta Node.js 20 o posterior en PATH.
+
+1. Pulsa **Añadir archivos** y elige uno o varios DBK.
+2. Elige la **carpeta de destino**.
+3. Pulsa **Validar** para comprobarlos sin escribir, o **Convertir** para generar los proyectos.
+4. Consulta **Resultado** y usa **Abrir destino** para localizar los proyectos.
+
+La ventana ejecuta la misma CLI con salida JSON. Los respaldos y los proyectos se procesan en el ordenador.
+
 ## Formato comprobado
 
 - Backups de una canción en un solo DBK, PCM de **16 bits a 44,1 kHz**, con el mapa de tempo **120 BPM** comprobado por el extractor. Se rechazan archivos truncados, formatos sin verificar y estructuras incompatibles. Máximo de 256 bloques de audio.
