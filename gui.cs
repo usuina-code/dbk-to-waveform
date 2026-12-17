@@ -103,8 +103,8 @@ internal sealed class ConverterWindow : Form
 
         if (node == null)
         {
-            status.Text = "Node.js no está disponible en PATH.";
-            details.Text = "Instala Node.js 20 o posterior y vuelve a abrir la aplicación.";
+            status.Text = "No se encontró el motor de conversión.";
+            details.Text = "Extrae el ZIP completo y conserva la carpeta runtime junto al ejecutable.";
         }
 
         FormClosing += delegate(object sender, FormClosingEventArgs e)
@@ -267,6 +267,9 @@ internal sealed class ConverterWindow : Form
 
     private static string FindNode()
     {
+        string bundled = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "runtime", "node.exe");
+        if (File.Exists(bundled)) return bundled;
+
         string path = Environment.GetEnvironmentVariable("PATH") ?? "";
         foreach (string entry in path.Split(Path.PathSeparator))
         {

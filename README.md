@@ -24,7 +24,7 @@ La CLI crea una carpeta por canción y se detiene para esa canción si el destin
 
 ## Interfaz gráfica para Windows
 
-Desde el repositorio clonado, abre **Abrir GUI.cmd** con doble clic. El lanzador compila la ventana con .NET Framework y la abre. Si tienes el paquete ya compilado, extrae el ZIP completo y abre **dbk-to-waveform-gui.exe**. En ambos casos hace falta Node.js 20 o posterior en PATH.
+Desde el repositorio clonado, abre **Abrir GUI.cmd** con doble clic. El lanzador compila la ventana con .NET Framework y la abre. Si tienes el paquete ya compilado, extrae el ZIP completo y abre **dbk-to-waveform-gui.exe**. El ZIP autónomo para Windows x64 incluye Node.js en la carpeta runtime. La ejecución desde el repositorio clonado también admite Node.js 20 o posterior en PATH.
 
 1. Pulsa **Añadir archivos** y elige uno o varios DBK.
 2. Elige la **carpeta de destino**.
